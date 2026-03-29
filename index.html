@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimbus - Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="weather-app">
+        <header>
+            <input type="text" id="locationInput" placeholder="Enter city name..." autocomplete="off">
+            <button id="searchBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </button>
+            <button id="locationBtn" class="icon-btn" title="Use My Location">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+            </button>
+        </header>
+
+        <div class="weather-error" id="errorMsg">Location not found. Please try again.</div>
+
+        <div class="weather-content" id="weatherContent">
+            <h2 id="cityName">London</h2>
+            <p id="weatherDesc" class="description">Clear Sky</p>
+            
+            <div class="temp-container">
+                <h1 id="temperature">22°</h1>
+            </div>
+
+            <div class="details">
+                <div class="detail-col">
+                    <p class="label">Humidity</p>
+                    <p class="value" id="humidity">--</p>
+                </div>
+                <div class="detail-col">
+                    <p class="label">Wind</p>
+                    <p class="value" id="windSpeed">--</p>
+                </div>
+            </div>
+            <div class="details" style="padding-top: 15px; border-top: none;">
+                <div class="detail-col">
+                    <p class="label">Feels Like</p>
+                    <p class="value" id="feelsLike">--</p>
+                </div>
+                <div class="detail-col">
+                    <p class="label">Pressure</p>
+                    <p class="value" id="pressure">--</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
